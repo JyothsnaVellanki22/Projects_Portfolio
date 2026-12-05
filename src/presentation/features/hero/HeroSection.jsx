@@ -50,7 +50,7 @@ export default function HeroSection() {
         <div className="simple-hero-content">
           {/* Main Headline */}
           <h1 className="hero-main-title animate-hero-2">
-            Hi, I’m <span className="hero-title-name">Jyothsna Vellanki</span>.
+            Hi, I’m <span className="hero-title-name">Jyothsna</span>.
           </h1>
 
           {/* Bio Lead */}
